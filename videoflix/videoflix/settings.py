@@ -113,11 +113,11 @@ WSGI_APPLICATION = "videoflix.wsgi.application"
 DATABASES = {
     "default": {
         "ENGINE": "django.db.backends.postgresql_psycopg2",
-        "NAME": env("DB_NAME"),
-        "USER": env("DB_USER"),
-        "PASSWORD": env("DB_PASSWORD"),
-        "HOST": env("DB_HOST"),
-        "PORT": env("DB_PORT"),
+        "NAME": "videoflix_backend",
+        "USER": "videoflix_admin",
+        "PASSWORD": "videoflix12345",
+        "HOST": "localhost",
+        "PORT": "5432",
     }
 }
 
